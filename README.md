@@ -152,6 +152,7 @@ Get `nexus-tpx-<version>.zip` from the [latest release](../../releases/latest). 
 - **Unplugging:** eject the drive from the overlay, or turn the console off, before you unplug it.
 - **NX Duo:** NX Duo and a USB drive can't be used at the same time, because both need the console's USB-C port.
 - **Network shares:** playing games from a network share (SMB or NFS), Nexus's Direct Play, isn't included.
+- **Homebrew menu with R:** holding R while opening a game on the drive closes it with an error. To open the homebrew menu with full memory, hold R on a game from the microSD or the console instead.
 
 ## ❓ FAQ
 

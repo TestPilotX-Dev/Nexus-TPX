@@ -152,6 +152,7 @@ Descarga `nexus-tpx-<versión>.zip` de la [última versión](../../releases/late
 - **Desconectar el disco:** expúlsalo desde el overlay, o apaga la consola, antes de desconectarlo.
 - **NX Duo:** NX Duo y un disco USB no se pueden usar al mismo tiempo, porque los dos necesitan el puerto USB-C de la consola.
 - **Carpetas de red:** jugar desde una carpeta compartida en la red (SMB o NFS), el Direct Play de Nexus, no está incluido.
+- **Menú de homebrew con R:** si mantienes R al abrir un juego del disco, se cierra con un error. Para abrir el menú de homebrew con toda la memoria, mantén R al abrir un juego de la microSD o de la consola.
 
 ## ❓ Preguntas frecuentes
 
